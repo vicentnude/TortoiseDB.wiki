@@ -46,7 +46,7 @@ Command codes and the argument fields are separated by one space.
 
 The argument field consists of a "variable length character string" ending with the character sequence <CRLF>.  The receiver will not perform any action until this sequence is received.
 
-#### <To be continued...>
+#### &lt;To be continued...&gt;
 
 
 ### 3.4 Error Command
