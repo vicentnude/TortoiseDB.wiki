@@ -1,10 +1,11 @@
-## TortoiseDB Specification
+# TortoiseDB Protocol
+## 1 TortoiseDB Specification
 
 DB := DataBase
 
 Commands with size fixed in 8 bytes (4 chars).
 
-### Client Commands Semantics:
+### 1.1 Client Commands Semantics:
 
 * STRT used to start the communication with the server it requires. The user needs to provide a valid username and password. The administrator user can add new users. 
 
@@ -24,7 +25,7 @@ Example of usage of each message:
     
 -- STRT 
 
-### Server Commands Semantics:
+### 1.2 Server Commands Semantics:
 
 * STRS when a user send STRT to establish connection, the server sends back an acknowledge message.
 
@@ -36,7 +37,7 @@ Example of usage of each message:
 
 String with a fixed size (255 characters). In java each entry takes 510 bytes.
 
-### Command Syntax
+### 1.3 Command Syntax
 
 The commands consist of a command code followed by an argument field.  Command codes are four alphabetic characters.  Upper and lower case alphabetic characters have to be treated identically. Thus, any of the following may represent the strt command:
 
@@ -49,7 +50,7 @@ The argument field consists of a "variable length character string" ending with 
 #### &lt;To be continued...&gt;
 
 
-### 3.4 Error Command
+### 1.4 Error Command
 
 Client Errors:  
 ERRO '401' - "Malformed command"  
