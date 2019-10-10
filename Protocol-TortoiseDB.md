@@ -46,15 +46,10 @@ Command codes and the argument fields are separated by one space.
 
 The argument field consists of a "variable length character string" ending with the character sequence <CRLF>.  The receiver will not perform any action until this sequence is received.
 
+#### <To be continued...>
+
 
 ### 3.4 Error Command
-
-Server Errors:  
-ERRO '501' - "Malformed command"  
-ERRO '502' - "Unexpected command"  
-ERRO '503' - "Timeout"  
-ERRO '504' - "No Enough Money"  
-ERRO '510' - "Undefined error"  
 
 Client Errors:  
 ERRO '401' - "Malformed command"  
@@ -62,3 +57,10 @@ ERRO '402' - "Unexpected command"
 ERRO '403' - "Timeout"  
 ERRO '404' -  
 ERRO '410' - "Undefined error"  
+
+Server Errors:  
+ERRO '501' - "Malformed command"  
+ERRO '502' - "Unexpected command"  
+ERRO '503' - "Timeout"  
+ERRO '504' - "No Enough Money"  
+ERRO '510' - "Undefined error"  
