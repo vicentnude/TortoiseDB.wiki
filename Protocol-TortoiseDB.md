@@ -2,7 +2,9 @@
 
 DB := DataBase
 
-Commands with size fixed in 8 bytes (4 chars). The commands allowed by the client side is:
+Commands with size fixed in 8 bytes (4 chars).
+
+### User Commands Semantics:
 
 -- STRT used to start the communication with the server it requires. The user needs to provide a valid username and password. The administrator user can add new users. 
 
@@ -22,7 +24,7 @@ Example of usage of each message:
     
 -- STRT 
 
-### Commands used by the server:
+### Server Commands Semantics:
 
 -- ERRO when an error occurs during the execution the server sends string error to the user informing it. The execution doesn’t stop.
 
