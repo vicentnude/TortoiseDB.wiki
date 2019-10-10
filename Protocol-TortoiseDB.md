@@ -22,7 +22,7 @@ Example of usage of each message:
     
 -- STRT 
 
-Commands used by the server:
+### Commands used by the server:
 
 -- ERRO when an error occurs during the execution the server sends string error to the user informing it. The execution doesn’t stop.
 
