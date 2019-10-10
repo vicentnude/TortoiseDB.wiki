@@ -33,6 +33,8 @@ Example of usage of each message:
 
 * RETN when a user calls GETT to obtain the value of a specific key from the DB, the server sends back a return message with the key and the value of the entry.
 
+* EXSA when a user calls EXST
+
 * ERRO when an error occurs during the execution the server sends string error to the user informing it. The execution doesn’t stop.
 
 String with a fixed size (255 characters). In java each entry takes 510 bytes.
