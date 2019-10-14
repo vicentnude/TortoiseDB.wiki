@@ -17,7 +17,7 @@ Commands with size fixed in 8 bytes (4 chars).
 
 * UPDT update the value using the key provided by the client.
 
-* EXST checks if the key exist. Nothing more and nothing less.
+* EXST checks if the key exist.
 
 * EXIT closes the connection between the client and the server. End the client application.
 
@@ -48,8 +48,27 @@ STRT	Strt	strt	StRt	sTrT	STrt	stRT
 Command codes and the argument fields are separated by one space.
 
 The argument field consists of a "variable length character string" ending with the character sequence <CRLF>.  The receiver will not perform any action until this sequence is received.
+STRT &lt;SP&gt; &lt;snum&gt;<br>
+STRS <br>
+SETT &lt;SP&gt; &lt;snum&gt; &lt;SP&gt; &lt;string&gt;<br>
+GETT &lt;SP&gt; &lt;snum&gt;<br>
+RETN &lt;SP&gt; &lt;string&gt;<br>
+DELT &lt;SP&gt; &lt;snum&gt;<br>
+UPDT &lt;SP&gt; &lt;snum&gt; &lt;SP&gt; &lt;string&gt;
+ACKN &lt;SP&gt; &lt;snum&gt;<br>
+EXST &lt;SP&gt; &lt;snum&gt;
+ERRO &lt;SP&gt; &lt;snume&gt;<br>
+EXIT <br>
 
-#### &lt;To be continued...&gt;
+The syntax of the above argument fields (using BNF notation where applicable) is given below.
+
+&lt;snum&gt; ::= &lt;num&gt; | &lt;num&gt; &lt;snum&gt;<br>
+&lt;snume&gt; ::= &lt;num&gt;&lt;num&gt;<br>
+&lt;num&gt; ::= any one of the code ASCII from 48 to 57 (“0”,”1”,”2”,”3”,”4”,”5”,”6”,”7”,”8”,”9”)<br>
+&lt;string&gt; ::= &lt;char&gt; | &lt;char&gt; &lt;string&gt;<br>
+&lt;char&gt; ::= any one of the 128 ASCII characters, but not any &lt;special&gt; or &lt;SP&gt;<br>
+&lt;special&gt; ::= """ (ASCII code 34) and the control characters (ASCII codes 0 through 31 inclusive and 127)<br>
+&lt;SP&gt; ::= the space character (ASCII code 32)<br>
 
 
 ### 1.4 Error Command
