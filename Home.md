@@ -56,7 +56,7 @@ RETN &lt;SP&gt; &lt;string&gt;<br>
 DELT &lt;SP&gt; &lt;snum&gt;<br>
 UPDT &lt;SP&gt; &lt;snum&gt; &lt;SP&gt; &lt;string&gt;
 ACKN &lt;SP&gt; &lt;snum&gt;<br>
-EXST &lt;SP&gt; &lt;snum&gt;
+EXST &lt;SP&gt; &lt;snum&gt;<br>
 ERRO &lt;SP&gt; &lt;snume&gt;<br>
 EXIT <br>
 
