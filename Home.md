@@ -49,7 +49,7 @@ Command codes and the argument fields are separated by one space.
 
 The argument field consists of a "variable length character string" ending with the character sequence <CRLF>.  The receiver will not perform any action until this sequence is received.
 
-STRT &lt;SP&gt; &lt;snum&gt;<br>
+STRT <br>
 STRS <br>
 SETT &lt;SP&gt; &lt;snum&gt; &lt;SP&gt; &lt;string&gt;<br>
 GETT &lt;SP&gt; &lt;snum&gt;<br>
