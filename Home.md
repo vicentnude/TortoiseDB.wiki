@@ -57,13 +57,13 @@ DELT &lt;SP&gt; &lt;snum&gt;<br>
 UPDT &lt;SP&gt; &lt;snum&gt; &lt;SP&gt; &lt;string&gt;
 ACKN &lt;SP&gt; &lt;snum&gt;<br>
 EXST &lt;SP&gt; &lt;snum&gt;<br>
-ERRO &lt;SP&gt; &lt;snume&gt;<br>
+ERRO &lt;SP&gt; &lt;enum&gt;<br>
 EXIT <br>
 
 The syntax of the above argument fields (using BNF notation where applicable) is given below.
 
 &lt;snum&gt; ::= &lt;num&gt; | &lt;num&gt; &lt;snum&gt;<br>
-&lt;snume&gt; ::= &lt;num&gt;&lt;num&gt;<br>
+&lt;enum&gt; ::= &lt;num&gt;&lt;num&gt;&lt;num&gt;<br>
 &lt;num&gt; ::= any one of the code ASCII from 48 to 57 (“0”,”1”,”2”,”3”,”4”,”5”,”6”,”7”,”8”,”9”)<br>
 &lt;string&gt; ::= &lt;char&gt; | &lt;char&gt; &lt;string&gt;<br>
 &lt;char&gt; ::= any one of the 128 ASCII characters, but not any &lt;special&gt; or &lt;SP&gt;<br>
