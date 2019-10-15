@@ -7,7 +7,7 @@ Commands with size fixed in 8 bytes (4 chars).
 
 ### 1.1 Client Commands Semantics:
 
-* STRT used to start the communication with the server it requires. The user needs to provide a valid username and password. The administrator user can add new users. 
+* STRT used to load a DB storage in the server. If not exist the DB this is to create.
 
 * SETT when a sett message is sent the client wants to save a key value in the DB. In case that the key already exist in the DB, this function returns an error and the user can user the update (UPDT) function if he wants to. Otherwise the value stored.
 
