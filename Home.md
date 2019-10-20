@@ -54,10 +54,10 @@ STRS <br>
 SETT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
 GETT &lt;SP&gt; &lt;key&gt;<br>
 RETN &lt;SP&gt; &lt;string&gt;<br>
-DELT &lt;SP&gt; &lt;snum&gt;<br>
-UPDT &lt;SP&gt; &lt;snum&gt; &lt;SP&gt; &lt;string&gt;<br>
-ACKN &lt;SP&gt; &lt;snum&gt;<br>
-EXST &lt;SP&gt; &lt;snum&gt;<br>
+DELT &lt;SP&gt; &lt;key&gt;<br>
+UPDT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
+ACKN &lt;SP&gt; &lt;key&gt;<br>
+EXST &lt;SP&gt; &lt;key&gt;<br>
 EXSA &lt;SP&gt; &lt;bool&gt;<br>
 ERRO &lt;SP&gt; &lt;enum&gt;<br>
 EXIT <br>
