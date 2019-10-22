@@ -9,7 +9,7 @@ Commands with size fixed in 8 bytes (4 chars).
 
 * STRT used to load a DB storage in the server. If not exist the DB this is to create.
 
-* SETT when a sett message is sent the client wants to save a key value in the DB. In case that the key already exist in the DB, this function returns an error and the user can user the update (UPDT) function if he wants to. Otherwise the value stored.
+* SETT when a sett message is sent the client wants to save a key value in the DB. In case that the key already exist in the DB, this function returns an error and the user can update (UPDT) the function if he wants to.
 
 * GETT the gett function returns the value from a key provided by the client.
 
@@ -56,16 +56,15 @@ GETT &lt;SP&gt; &lt;key&gt;<br>
 RETN &lt;SP&gt; &lt;string&gt;<br>
 DELT &lt;SP&gt; &lt;key&gt;<br>
 UPDT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
-ACKN &lt;SP&gt; &lt;key&gt;<br>
+ACKN &lt;SP&gt; &lt;string&gt;<br>
 EXST &lt;SP&gt; &lt;key&gt;<br>
 EXSA &lt;SP&gt; &lt;bool&gt;<br>
-ERRO &lt;SP&gt; &lt;enum&gt;<br>
+ERRO &lt;SP&gt; &lt;snum&gt;<br>
 EXIT <br>
 
 The syntax of the above argument fields (using BNF notation where applicable) is given below.
 
 &lt;snum&gt; ::= &lt;num&gt; | &lt;num&gt; &lt;snum&gt;<br>
-&lt;enum&gt; ::= &lt;num&gt; &lt;num&gt; &lt;num&gt;<br>
 &lt;num&gt; ::= any one of the code ASCII from 48 to 57<br>
 &lt;bool&gt; ::= “0” (ASCII code 48) | “1” (ASCII code 49)<br>
 &lt;key&gt; ::= &lt;char&gt; | &lt;char&gt; &lt;string&gt;<br>
