@@ -77,13 +77,13 @@ The syntax of the above argument fields (using BNF notation where applicable) is
 
 ### 1.4 Error Command
 
-Client Errors:  
-ERRO '401' - "Malformed command"  
-ERRO '402' - "Unexpected command"   
-ERRO '410' - "Undefined error"  
+Client Errors:<br>
+ERRO '401' - "Malformed command"<br>
+ERRO '402' - "Unexpected command"<br>
+ERRO '410' - "Undefined error"
 
-Server Errors:  
-ERRO '501' - "Malformed command"  
-ERRO '502' - "Unexpected command"
-ERRO '503' - "Key not exists" 
-ERRO '510' - "Undefined error"  
+Server Errors: <br>
+ERRO '501' - "Malformed command"<br>
+ERRO '502' - "Unexpected command"<br>
+ERRO '503' - "Key not exists" <br>
+ERRO '510' - "Undefined error"
