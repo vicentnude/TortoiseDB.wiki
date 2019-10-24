@@ -59,7 +59,7 @@ UPDT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
 ACKN &lt;SP&gt; &lt;string&gt;<br>
 EXST &lt;SP&gt; &lt;key&gt;<br>
 EXSA &lt;SP&gt; &lt;bool&gt;<br>
-ERRO &lt;SP&gt; &lt;snum&gt;<br>
+ERRO &lt;SP&gt; &lt;snum&gt;&lt;string&gt;<br>
 EXIT <br>
 
 The syntax of the above argument fields (using BNF notation where applicable) is given below.
