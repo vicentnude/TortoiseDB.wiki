@@ -67,9 +67,10 @@ The syntax of the above argument fields (using BNF notation where applicable) is
 &lt;snum&gt; ::= &lt;num&gt; | &lt;num&gt; &lt;snum&gt;<br>
 &lt;num&gt; ::= any one of the code ASCII from 48 to 57<br>
 &lt;bool&gt; ::= “0” (ASCII code 48) | “1” (ASCII code 49)<br>
-&lt;key&gt; ::= &lt;char&gt; | &lt;char&gt; &lt;string&gt;<br>
+&lt;key&gt; ::= &lt;k&gt; | &lt;k&gt; &lt;key&gt;<br>
+&lt;k&gt; ::= any one of the 128 ASCII characters, but not any &lt;special&gt; or &lt;SP&gt;<br>
 &lt;string&gt; ::= &lt;char&gt; | &lt;char&gt; &lt;string&gt;<br>
-&lt;char&gt; ::= any one of the 128 ASCII characters, but not any &lt;special&gt; or &lt;SP&gt;<br>
+&lt;char&gt; ::= any one of the 128 ASCII characters, but not any &lt;special&gt;<br>
 &lt;special&gt; ::= """ (ASCII code 34) and the control characters (ASCII codes 0 through 31 inclusive and 127)<br>
 &lt;SP&gt; ::= the space character (ASCII code 32)<br>
 
