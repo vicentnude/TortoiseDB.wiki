@@ -85,5 +85,5 @@ ERRO '410' - "Undefined error"
 Server Errors: <br>
 ERRO '501' - "Malformed command"<br>
 ERRO '502' - "Unexpected command"<br>
-ERRO '503' - "Key not exists" <br>
+ERRO '503' - "Malformed Key" <br>
 ERRO '510' - "Undefined error"
