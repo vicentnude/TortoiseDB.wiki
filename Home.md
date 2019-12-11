@@ -19,6 +19,12 @@ Commands with size fixed in 8 bytes (4 chars).
 
 * EXST checks if the key exist.
 
+* DECR the decr function substract one to the value from a key provided by the client.
+
+* INCR the incr function adds one to the value from a key provided by the client.
+
+
+
 * EXIT closes the connection between the client and the server. End the client application.
 
 Example of usage of each message:
@@ -59,6 +65,8 @@ UPDT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
 ACKN &lt;SP&gt; &lt;string&gt;<br>
 EXST &lt;SP&gt; &lt;key&gt;<br>
 EXSA &lt;SP&gt; &lt;bool&gt;<br>
+DECR &lt;SP&gt; &lt;key&gt;<br>
+INCR &lt;SP&gt; &lt;key&gt;<br>
 ERRO &lt;SP&gt; &lt;snum&gt;&lt;string&gt;<br>
 EXIT <br>
 
