@@ -19,11 +19,17 @@ Commands with size fixed in 8 bytes (4 chars).
 
 * EXST checks if the key exist.
 
-* DECR the decr function substract one to the value from a key provided by the client.
+* DECR the decr function substract one to the value from a key provided by the client. **
 
-* INCR the incr function adds one to the value from a key provided by the client.
+* INCR the incr function adds one to the value from a key provided by the client. **
 
+* INCRBY increments a value got from a given key by a number provided by the client. **
 
+* SADD appends the value to a list given by the key, if the key doesn't exist it creates a new list and adds the value. Returns error if the element is not a list and if the value already exists.
+
+* SREM removes the value from the list given by the key. Trows errors if the value does not exist, the element is not a list or if the key does not exist.
+
+* SAVE saves the database to disk.
 
 * EXIT closes the connection between the client and the server. End the client application.
 
@@ -67,6 +73,11 @@ EXST &lt;SP&gt; &lt;key&gt;<br>
 EXSA &lt;SP&gt; &lt;bool&gt;<br>
 DECR &lt;SP&gt; &lt;key&gt;<br>
 INCR &lt;SP&gt; &lt;key&gt;<br>
+INCRBY &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;int&gt;<br>
+SADD &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
+SETT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
+SREM &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
+SAVE <br>
 ERRO &lt;SP&gt; &lt;snum&gt;&lt;string&gt;<br>
 EXIT <br>
 
