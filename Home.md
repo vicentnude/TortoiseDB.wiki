@@ -75,7 +75,6 @@ DECR &lt;SP&gt; &lt;key&gt;<br>
 INCR &lt;SP&gt; &lt;key&gt;<br>
 INCRBY &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;int&gt;<br>
 SADD &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
-SETT &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
 SREM &lt;SP&gt; &lt;key&gt; &lt;SP&gt; &lt;string&gt;<br>
 SAVE <br>
 ERRO &lt;SP&gt; &lt;snum&gt;&lt;string&gt;<br>
